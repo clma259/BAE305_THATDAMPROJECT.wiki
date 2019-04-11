@@ -22,7 +22,14 @@ Built by:
 # Program Code
 
 
-# Test Equipment
+# Test Equipment  
+  
+* Arduino IDE
+* Constructed Dam 
+* Lenovo PC
+* Micro USB cord
+* Water
+* Vase to hold water
 
 
 # Test Procedures 
