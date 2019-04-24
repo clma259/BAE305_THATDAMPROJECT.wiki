@@ -13,7 +13,7 @@ The goal of this semester was to create a project that will demonstrate an innov
 
 # Video
 
-
+[That Dam Project Video](https://www.youtube.com/watch?v=e6_z8D_Jz9A&feature=youtu.be)
 
 # Materials
 ## Dam:
@@ -75,7 +75,7 @@ Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor
 
 # Test Procedures 
 
-INCLUDE MEASURING THE RESISTOR AND MEASURING JUST THE DEPTH SENSOR 
+We used the multimeter to measure the actual reading of our resistor. In addition, we used the multimeter to measure the resistance of our sensor at varying depths of water. The results can be seen in the next section. 
 
 Before attaching the circuit to our dam door, we tested the circuit first while just attached to the depth sensor and our servo motor and wheel. We stood the depth sensor upright in the vase full of water and connected it to the circuit and the servo motor. We then ran our arduino code for various trials to fine tune our code to the components to be able to have our motor/ wheel turn to move the floodgate door up and down based on the sensor output. 
  
