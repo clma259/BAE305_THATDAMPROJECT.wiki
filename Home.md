@@ -45,19 +45,23 @@ The goal of this semester was to create a project that will demonstrate an innov
 * Tape
 
 ## Bill of Materials
-
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/BOM.PNG" align="center" height="300"  ></a>
 
 # Assembly Procedures
 ## Model:
 To assemble the dam, we first poured the concrete mix in the large plastic bin. We then added water and mixed the two together until we got a good consistency. Then, we shaped the concrete into the form of a dam to the best of our ability, and used seven straws taped together to make the hole for the water to flow through. The depth sensor was taped to inside wall of the tub. The door mount was hot glued on the side of the dam. The motor was mounted on cardboard placed across the top of the tub. 
 
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/IMG_6427%20(1).JPG" align="center" height="300"  ></a>
 
 ## Wiring and Schematic
 Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor, the below circuit was constructed. 
 
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/schematic.png" align="center" height="300"  ></a>
 
 # Program Code
 
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage1.PNG" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage2.PNG" align="center" height="300"  ></a>
 
 # Test Equipment  
 * Arduino IDE
@@ -69,17 +73,24 @@ Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor
 * Vase to hold water
 
 
-
 # Test Procedures 
- 
+
+INCLUDE MEASURING THE RESISTOR AND MEASURING JUST THE DEPTH SENSOR 
+
 Before attaching the circuit to our dam door, we tested the circuit first while just attached to the depth sensor and our servo motor and wheel. We stood the depth sensor upright in the vase full of water and connected it to the circuit and the servo motor. We then ran our arduino code for various trials to fine tune our code to the components to be able to have our motor/ wheel turn to move the floodgate door up and down based on the sensor output. 
  
 # Test Results
+* Resistor actual: 546 Ohms
+* Error in depth allowance: +/- 0.5"
 
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/data.png" align="center" height="300"  ></a>
+
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/depthsensorgraph.PNG" align="center" height="300"  ></a>
 
 # Discussion
 ## Design Decisions
 The model dam was made out of concrete to result in the scale model we created. The concrete was molded in a plastic bin so that there was an enclosed testing area. Within the dam, straws were placed in a bunch so that the water had an exit pathway to the other side of the dam.
+
 Once the dam model was created, we 3D printed a door and a door slide. The door slide was then glued to the bottom of the dam so that the door would be placed in front of the water exit pathway. Then the door was placed in the slide and a line of fishing wire was tied to the door. The other end of this fishing line was then connected to the servo wheel on the servo motor. This allowed the opening and closing of the door when the water level increased or decreased at the five inch mark. 
 
 ## Conclusion
