@@ -86,6 +86,14 @@ Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor
 
 We used the multimeter to measure the actual reading of our resistor. In addition, we used the multimeter to measure the resistance of our sensor at varying depths of water. The results can be seen in the next section. 
 
+THIS IS SAMPLE CODE TO SEE IF SENSOR WAS WORKING PROPERLY: IT WAS(DELETE THIS SENTENCE AFTER YOU ADD TO THIS SECTION)
+
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/sensorreading.PNG" align="center" height="300"  ></a>
+
+THIS WAS OUR FIRST ATTEMPT AT GETTING SERVO CODE WORKING: THIS IS WHERE WE FOUND OUT WE HAVE A CONTINUOUS MOTOR AND THIS METHOD WOULD NOT WORK(DELETE THIS SENTENCE AFTER YOU ADD TO THE SECTION)
+
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/servosample.PNG" align="center" height="300"  ></a>
+
 Before attaching the circuit to our dam door, we tested the full circuit(all components connected). We stood the depth sensor upright in a vase full of water and connected it to the rest of the circuit. We would compile and upload the arduino code to the redboard throughout the testing as we made changes. We would manually lift and lower the depth sensor to simulate the water depth rising and lowering. The arduino IDE would print out the sensor reading for us to check along the way. We would also make changes to the delays that the servos ran to optimize how far the door needed to open or close. We repeated this process until we had a fully optimized circuit. 
  
 # Test Results
