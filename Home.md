@@ -84,13 +84,13 @@ Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor
 
 # Test Procedures 
 
-We used the multimeter to measure the actual reading of our resistor. In addition, we used the multimeter to measure the resistance of our sensor at varying depths of water. The results can be seen in the next section. 
+We used the multimeter to measure the actual reading of our resistor. In addition, we used the multimeter to measure the resistance of our sensor at varying depths of water. The results can be seen in the Test Results section. 
 
-THIS IS SAMPLE CODE TO SEE IF SENSOR WAS WORKING PROPERLY: IT WAS(DELETE THIS SENTENCE AFTER YOU ADD TO THIS SECTION)
+To test the working capability of the depth sensor, we used the following sample code: 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/sensorreading.PNG" align="center" height="300"  ></a>
 
-THIS WAS OUR FIRST ATTEMPT AT GETTING SERVO CODE WORKING: THIS IS WHERE WE FOUND OUT WE HAVE A CONTINUOUS MOTOR AND THIS METHOD WOULD NOT WORK(DELETE THIS SENTENCE AFTER YOU ADD TO THE SECTION)
+To begin testing the servo motor, we used the code below. After multiple test runs, we realized the code was not suitable for a continuous motor, but for a non-continuous motor. It was then altered to accommodate for the servo motor we had chosen for this project. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/servosample.PNG" align="center" height="300"  ></a>
 
