@@ -17,7 +17,7 @@ The goal of this semester was to create a project that will demonstrate an innov
 # Materials
 ## For The Dam:
 * Large Plastic Bin 
-* Quickcrete Cement Mix 
+* Quikrete Concrete Mix 
 * Straws
 * Water
 
@@ -44,8 +44,7 @@ The goal of this semester was to create a project that will demonstrate an innov
 * Hot Glue Gun
 * Tape
 
-## Bill of Materials
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/BOM.PNG" align="center" height="300"  ></a>
+## Total Cost: $84.51
 
 # Assembly Procedures
 ## Model:
