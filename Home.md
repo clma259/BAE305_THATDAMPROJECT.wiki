@@ -11,6 +11,15 @@ Built by:
 # Summary
 The goal of this semester was to create a project that will demonstrate an innovative use of electronics, sensors, and/or controls to solve a problem. As a team, we decided that we wanted to solve the problem of water levels rising above a set level. To solve this problem, we decided that a model of a dam would suffice. The model of the dam was created with the use of the materials listed below. The water level of the dam was controlled via a PLA plastic floodgate that was raised and lowered based off a depth sensor which controlled a servo motor and servo wheel. When the water level rose above the desired depth of five inches, the depth sensor would communicate to the servo motor to lift the door using fishing wire and a servo wheel. The implementation of this structure and software resulted in a functioning dam. The results were that as the water level rose above the five inch mark, the servo motor would rotate and the door would rise. Then, as the water level lowered below the five inch level, the servo motor would rotate the other direction, closing the door. This change in opening and closing the door resulted in a functioning model dam. 
 
+# Design Constraints
+* Fits in a bin
+* Circuit opens a gate if the depth sensor reading is above the marked level
+* Circuit continues reading depth sensor
+* Circuit closes gate once the marked depth level is reached
+* Gallons of water used > 1 && <15: **Used = 3 gal**
+* Target depth = 5” +/- 0.5”
+
+
 # Video
 
 [That Dam Project Video](https://www.youtube.com/watch?v=e6_z8D_Jz9A&feature=youtu.be)
