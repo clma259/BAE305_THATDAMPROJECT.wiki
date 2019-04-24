@@ -3,33 +3,71 @@
 
 Built by:
 *  Kayla Danicki 
+*  **Scrum Master: Cameron Magolan**
 *  **Product Owner: Whitney Phelps** 
-*  **Scrum Master: Cameron Magolan** 
 *  Katie Ricciardi
 
-# Summary
 
+# Summary
+The goal of this semester was to create a project that will demonstrate an innovative use of electronics, sensors, and/or controls to solve a problem. As a team, we decided that we wanted to solve the problem of water levels rising above a set level. To solve this problem, we decided that a scale model of a dam would suffice. The scale model of the dam was created with the use of the materials listed below. These materials were then constructed to result in a concrete dam located in a plastic bin. The water level of the dam was controlled via a PLA plastic floodgate that was raised and lowered based off a depth sensor which controlled a servo motor and servo wheel. When the water level rose above a set depth of five inches, the depth sensor would communicate to the servo motor and the servo motor would turn the servo wheel which would lift or drop the door with the fishing wire. The implementation of this build and code, resulted in a functioning dam. The results were that as the water level rose above the five inch mark, the servo motor would rotate and the door would rise. Then as the water level lowered below the five inch level, the servo motor would rotate the other direction, closing the door. This change in opening and closing the door resulted in a functioning model dam. 
 
 # Video
 
 
 # Materials
+## For The Dam:
+* Large Plastic Bin 
+* Quickcrete Cement Mix 
+* Straws
+* Water
+
+## For Floodgate Door:
+* PLA Plastic 
+* 3D Printer
+* On Shape and Cura (applications to 3D print)
+* Laptop with the above applications 
+
+## For The Components: 
+* Arduino Red Board 
+* Micro USB Cord
+* Arduino IDE
+* Laptop with Arduino IDE 
+* Continuous Servo Motor
+* Servo Mounting Plate
+* Servo Wheel
+* Depth Sensor 
+* Fishing Wire 
+* Wires
+* Mini Breadboard
+* 560 Ohm Resistor 
+* Hot Glue
+* Hot Glue Gun
+* Tape
+
+## Bill of Materials
 
 
 # Assembly Procedures
+## Model:
+To assemble the dam, we first poured the concrete mix in the large plastic bin. We then added water and mixed the two together until we got a good consistency. Then, we shaped the concrete into the form of a dam to the best of our ability, and used seven straws taped together to make the hole for the water to flow through. The depth sensor was taped to inside wall of the tub. The door mount was hot glued on the side of the dam. The motor was mounted on cardboard placed across the top of the tub. 
+
+
+## Wiring and Schematic
+Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor, the below circuit was constructed. 
 
 
 # Program Code
 
 
 # Test Equipment  
-  
 * Arduino IDE
 * Constructed Dam 
+* Fluke Multimeter
 * Lenovo PC
 * Micro USB cord
 * Water
 * Vase to hold water
+
 
 
 # Test Procedures 
@@ -41,6 +79,10 @@ Before attaching the circuit to our dam door, we tested the circuit first while 
 
 # Discussion
 ## Design Decisions
+The model dam was made out of concrete to result in the scale model we created. The concrete was molded in a plastic bin so that there was an enclosed testing area. Within the dam, straws were placed in a bunch so that the water had an exit pathway to the other side of the dam.
+Once the dam model was created, we 3D printed a door and a door slide. The door slide was then glued to the bottom of the dam so that the door would be placed in front of the water exit pathway. Then the door was placed in the slide and a line of fishing wire was tied to the door. The other end of this fishing line was then connected to the servo wheel on the servo motor. This allowed the opening and closing of the door when the water level increased or decreased at the five inch mark. 
 
 ## Conclusion
 (what worked and what didn't... limitations?)
+-We used a Continuous Servo Motor to raise and lower our floodgate door based on a profesoral recommendation. Upon testing, we have determined that a Non-Continuous Servo Motor would be more ideal for the coding needed to optimally operate the circuit. 
+- should add a button to tell when the door is actually open/closed instead of defining the door as closed from the beginning
