@@ -9,25 +9,26 @@ Built by:
 
 
 # Summary
-The goal of this semester was to create a project that will demonstrate an innovative use of electronics, sensors, and/or controls to solve a problem. As a team, we decided that we wanted to solve the problem of water levels rising above a set level. To solve this problem, we decided that a scale model of a dam would suffice. The scale model of the dam was created with the use of the materials listed below. These materials were then constructed to result in a concrete dam located in a plastic bin. The water level of the dam was controlled via a PLA plastic floodgate that was raised and lowered based off a depth sensor which controlled a servo motor and servo wheel. When the water level rose above a set depth of five inches, the depth sensor would communicate to the servo motor and the servo motor would turn the servo wheel which would lift or drop the door with the fishing wire. The implementation of this build and code, resulted in a functioning dam. The results were that as the water level rose above the five inch mark, the servo motor would rotate and the door would rise. Then as the water level lowered below the five inch level, the servo motor would rotate the other direction, closing the door. This change in opening and closing the door resulted in a functioning model dam. 
+The goal of this semester was to create a project that will demonstrate an innovative use of electronics, sensors, and/or controls to solve a problem. As a team, we decided that we wanted to solve the problem of water levels rising above a set level. To solve this problem, we decided that a model of a dam would suffice. The model of the dam was created with the use of the materials listed below. These materials were then constructed to result in a concrete dam located in a plastic bin. The water level of the dam was controlled via a PLA plastic floodgate that was raised and lowered based off a depth sensor which controlled a servo motor and servo wheel. When the water level rose above the desired depth of five inches, the depth sensor would communicate to the servo motor to lift the door using fishing wire and a servo wheel. The implementation of this structure and software, resulted in a functioning dam. The results were that as the water level rose above the five inch mark, the servo motor would rotate and the door would rise. Then, as the water level lowered below the five inch level, the servo motor would rotate the other direction, closing the door. This change in opening and closing the door resulted in a functioning model dam. 
 
 # Video
 
 
+
 # Materials
-## For The Dam:
+## Dam:
 * Large Plastic Bin 
 * Quikrete Concrete Mix 
 * Straws
 * Water
 
-## For Floodgate Door:
+## Door:
 * PLA Plastic 
 * 3D Printer
-* On Shape and Cura (applications to 3D print)
+* OnShape and Cura (applications to 3D print)
 * Laptop with the above applications 
 
-## For The Components: 
+## Components: 
 * Arduino Red Board 
 * Micro USB Cord
 * Arduino IDE
@@ -48,7 +49,7 @@ The goal of this semester was to create a project that will demonstrate an innov
 
 # Assembly Procedures
 ## Model:
-To assemble the dam, we first poured the concrete mix in the large plastic bin. We then added water and mixed the two together until we got a good consistency. Then, we shaped the concrete into the form of a dam to the best of our ability, and used seven straws taped together to make the hole for the water to flow through. The depth sensor was taped to inside wall of the tub. The door mount was hot glued on the side of the dam. The motor was mounted on cardboard placed across the top of the tub. 
+To assemble the dam, we first poured the concrete mix in the large plastic bin. We added water and mixed until the mixture was sticky. We then, to the best of our ability, shaped the concrete into the form of a dam. We placed seven straws taped together near the bottom half of the dam to make a hole for water to flow through. The depth sensor was taped to the inside wall of the tub on the upstream side. The door mount was hot glued on the downstream side of the dam. The motor was mounted on cardboard placed across the top of the tub. The full setup can be seen below. 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/IMG_6427%20(1).JPG" align="center" height="300"  ></a>
 
@@ -59,8 +60,8 @@ Using a Redboard, depth sensor, continuous servo motor, breadboard, and resistor
 
 # Program Code
 
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage1.PNG" align="center" height="300"  ></a>
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage2.PNG" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage1.PNG" align="center" height="500"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/codeimage2.PNG" align="center" height="500"  ></a>
 
 # Test Equipment  
 * Arduino IDE
@@ -82,7 +83,7 @@ Before attaching the circuit to our dam door, we tested the circuit first while 
 * Resistor actual: 546 Ohms
 * Error in depth allowance: +/- 0.5"
 
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/data.png" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/data.png" align="center" height="200"  ></a>
 
 <a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/depthsensorgraph.PNG" align="center" height="300"  ></a>
 
