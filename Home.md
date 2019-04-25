@@ -88,11 +88,11 @@ We used the multimeter to measure the actual reading of our resistor. In additio
 
 To test the working capability of the depth sensor, we used the following sample code: 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/sensorreading.PNG" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/sensorreading.PNG" align="center" height="400"  ></a>
 
 To begin testing the servo motor, we used the code below. After multiple test runs, we realized the code was not suitable for a continuous motor, but for a non-continuous motor. It was then altered to accommodate for the servo motor we had chosen for this project. 
 
-<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/servosample.PNG" align="center" height="300"  ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_THATDAMPROJECT/blob/master/servosample.PNG" align="center" height="400"  ></a>
 
 Before attaching the circuit to our dam door, we tested the full circuit(all components connected). We stood the depth sensor upright in a vase full of water and connected it to the rest of the circuit. We would compile and upload the arduino code to the redboard throughout the testing as we made changes. We would manually lift and lower the depth sensor to simulate the water depth rising and lowering. The arduino IDE would print out the sensor reading for us to check along the way. We would also make changes to the delays that the servos ran to optimize how far the door needed to open or close. We repeated this process until we had a fully optimized circuit. 
  
